@@ -33,11 +33,12 @@ Run in a compiler like VS code
 ## Roadmap
 
 - [x] Rank by deadlines
-- [x] Include needed time as a factor
-- [x] Include importance as a factor
+- [x] Include needed time as a factor (scheduled feature, included in code)
+- [x] Include importance as a factor (scheduled feature, included in code)
 - [x] Include exceptions to deal with wrong input
 - [x] Include function of writing in a file
-- [x] Change the ratio of different ranking factors
+- [x] Change the ratio of different ranking factors (scheduled feature, included in code)
+- [x] Can make a new schedule (scheduled feature, included in code) 
 - [x] Can finish an assignment
 - [x] Add an assignment
 - [ ] Use GUI 
