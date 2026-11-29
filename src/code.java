@@ -4,14 +4,14 @@ import java.util.Collections;
 void main() throws IOException{
     int num=Integer.parseInt(IO.readln("Number of assignments: "));
     //Use arraylists here, the length may vary at any time
-    ArrayList<String> cun=new ArrayList<String>();
-    ArrayList<String> da=new ArrayList<String>();
-    ArrayList<String> da2=new ArrayList<String>();
-    ArrayList<Integer> note=new ArrayList<Integer>();
-    ArrayList<Integer> times=new ArrayList<Integer>();
-    ArrayList<Double> score=new ArrayList<Double>();
-    ArrayList<Double> score2=new ArrayList<Double>();
-    ArrayList<Integer> importance=new ArrayList<Integer>();
+    ArrayList<String> cun=new ArrayList<String>();//names are here
+    ArrayList<String> da=new ArrayList<String>();//the dates that are going to be ranked
+    ArrayList<String> da2=new ArrayList<String>();//dates that will not be ranked
+    ArrayList<Integer> note=new ArrayList<Integer>();//note means to see if a date is already used
+    ArrayList<Integer> times=new ArrayList<Integer>();//the needed time
+    ArrayList<Double> score=new ArrayList<Double>();//the final score of each assignment, but will be ranked
+    ArrayList<Double> score2=new ArrayList<Double>();//final scores that will not be ranked
+    ArrayList<Integer> importance=new ArrayList<Integer>();//importance scores
     //ratio of deadline, needed time, importance
     double ratio1=0.2;
     double ratio2=0.3;
@@ -112,7 +112,6 @@ void main() throws IOException{
         IO.println("Press 3: Make a new schdule");
         IO.println("Press 4: Change the ranking structure");
         IO.println("Press 5: Store data in a file");
-        IO.println();
         IO.println("Press 6: Quit");
         int ye=0;//turn 1 if input is valid
         while(ye==0){
@@ -176,7 +175,7 @@ void main() throws IOException{
             for(int i=0;i<num;i++){
                 note.set(i,0);
             }
-            Collections.sort(da);//sort again
+            Collections.sort(da);//sort again, incase the array is unordered
             double sc=0.0;
             int rank=0;
             for(int j=0;j<num;j++){
@@ -209,14 +208,16 @@ void main() throws IOException{
                     da2.remove(ii);
                     note.remove(ii);
                     times.remove(ii);
-                    score.clear();//need to be readded
+                    score.clear();//need to be readded, because one assignment is removed
+                    //we have to completely clear it and add the existing ones
                     score2.clear();//need to be reset
-                    Collections.sort(da);
+                    Collections.sort(da);//sort the date in da, but da2 is in the order of being inputed
                     num-=1;
                     for(int i=0;i<num;i++){
                         double sc=0.0;
                         int rank=0;
                         //set score and score2 to a new version
+                        //score2 is in the order of being inputed
                         for(int j=0;j<num;j++){
                             if(da2.get(i).equals(da.get(j)) && note.get(j)==0){
                                 note.set(j,1);
