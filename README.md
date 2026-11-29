@@ -24,6 +24,7 @@ of the tasks based on these 3 pieces of information.
 ## Setup
 
 No bash setup.
+Download VS code, copy paste the code, install the java extensions and run.
 
 ## Usage
 
@@ -31,7 +32,17 @@ Run in a compiler like VS code
 
 ## Roadmap
 
-Change the ratio of each part in the sort
+- [x] Rank by deadlines
+- [x] Include needed time as a factor
+- [x] Include importance as a factor
+- [x] Include exceptions to deal with wrong input
+- [x] Include function of writing in a file
+- [x] Change the ratio of different ranking factors
+- [x] Can finish an assignment
+- [x] Add an assignment
+- [ ] Use GUI 
+
+## Demo
 
 ## Author
 
