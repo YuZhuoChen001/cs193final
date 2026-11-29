@@ -18,7 +18,7 @@ of the tasks based on these 3 pieces of information.
 ## Tech Stack
 
 - **Language:** Java
-- **Libraries:** Array, Sort, YearMonth function/methods, IO file, exceptions, GUI
+- **Libraries:** ArrayList, Sort, IO file, exceptions, GUI
 - **External tools:** None
 
 ## Setup
@@ -43,6 +43,8 @@ Run in a compiler like VS code
 - [ ] Use GUI 
 
 ## Demo
+
+
 
 ## Author
 
